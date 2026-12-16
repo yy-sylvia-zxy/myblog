@@ -20,6 +20,7 @@ public class DbMessageRepository implements MessageRepository {
     private final MessageMapper messageMapper;
 
     public DbMessageRepository(MessageMapper messageMapper) {
+
         this.messageMapper = messageMapper;
     }
 

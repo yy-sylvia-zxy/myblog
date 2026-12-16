@@ -18,7 +18,7 @@ import java.util.Optional;
  * 一个接口只能有一个实现被登记，否则 Spring 不知道递哪个给你
  * （NoUniqueBeanDefinitionException）。类保留着，作为 Week05 的历史证据。
  */
-// @Repository   ← Week06 起停用：避免与 DbMessageRepository 冲突
+//@Repository  ← Week06 起停用：避免与 DbMessageRepository 冲突
 public class InMemoryMessageRepository implements MessageRepository {
 
     // final 锁住的是"引用"不是"内容"：可以往里 add，但不能把 messages 指向另一个 List
