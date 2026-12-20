@@ -24,7 +24,19 @@ CREATE TABLE IF NOT EXISTS article (
     created_at DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 
+-- 4) 期末作业：岁月足迹经历表
+CREATE TABLE IF NOT EXISTS experience (
+    id          BIGINT AUTO_INCREMENT PRIMARY KEY,
+    year        INT          NOT NULL,
+    title       VARCHAR(200) NOT NULL,
+    category    VARCHAR(50)  NOT NULL,
+    description TEXT         NOT NULL,
+    created_at  TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    KEY idx_experience_year (year)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
 -- 验证
 SHOW TABLES;
 DESCRIBE message;
 DESCRIBE article;
+DESCRIBE experience;

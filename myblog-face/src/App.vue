@@ -4,6 +4,7 @@
       <RouterLink class="app-brand" to="/">MyBlog</RouterLink>
       <nav>
         <RouterLink to="/">文章列表</RouterLink>
+        <RouterLink to="/journey">岁月足迹</RouterLink>
         <RouterLink class="nav-write" to="/new">发表文章</RouterLink>
       </nav>
     </header>
