@@ -27,4 +27,16 @@ public class ApiExceptionAdvice {
     public Result<Void> notFound(NoSuchElementException ex) {
         return Result.fail(404, ex.getMessage() == null ? "not found" : ex.getMessage());
     }
+
+    @ExceptionHandler(IllegalArgumentException.class)
+    @ResponseStatus(HttpStatus.BAD_REQUEST)
+    public Result<Void> badRequest(IllegalArgumentException ex) {
+        return Result.fail(400, ex.getMessage() == null ? "bad request" : ex.getMessage());
+    }
+
+    @ExceptionHandler(IllegalStateException.class)
+    @ResponseStatus(HttpStatus.BAD_REQUEST)
+    public Result<Void> illegalState(IllegalStateException ex) {
+        return Result.fail(400, ex.getMessage() == null ? "request could not be processed" : ex.getMessage());
+    }
 }
